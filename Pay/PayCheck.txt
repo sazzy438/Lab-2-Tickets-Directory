@@ -1,0 +1,9 @@
+Bill Robinson
+Gross Amount:...............3575.00
+Federal income tax:..........536.25
+Provincial Tax:..............125.12
+Social Security Tax:.........205.56
+Medicare Tax:.................98.31
+Pension Plan:................178.75
+Health insurance:.............75.00
+Net Pay:....................2356.00
